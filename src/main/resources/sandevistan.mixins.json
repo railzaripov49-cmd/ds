@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.sandevistan.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MobEntityMixin",
+    "SkeletonShootMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
